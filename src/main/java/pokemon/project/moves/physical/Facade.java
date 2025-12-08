@@ -14,7 +14,7 @@ public class Facade extends PhysicalMove {
         boolean isBoosted = (cond == Status.BURN || cond == Status.POISON || cond == Status.PARALYZE);
 
         if (isBoosted) {
-            System.out.println("Facade's power is doubled!");
+            System.out.println("Facade's сила удваевается!");
             return super.calcBaseDamage(att, def) * 2;
         } else {
             return super.calcBaseDamage(att, def);
